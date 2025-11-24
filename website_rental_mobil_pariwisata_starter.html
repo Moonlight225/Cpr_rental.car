@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Rental Mobil Pariwisata - [Nama Usaha]</title>
+  <meta name="description" content="Sewa mobil pariwisata - Hiace, Elf, Innova. Paket harian & antar kota." />
+  <style>
+    /* Simple responsive styling - edit as needed */
+    :root{--accent:#0ea5a4;--muted:#6b7280}
+    body{font-family:Inter,system-ui,Arial,sans-serif;margin:0;color:#111}
+    header{background:linear-gradient(90deg,#056e66 0%,#0ea5a4 100%);color:white;padding:20px}
+    .container{max-width:1100px;margin:0 auto;padding:20px}
+    .flex{display:flex;gap:20px}
+    .col{flex:1}
+    .card{border:1px solid #e5e7eb;border-radius:10px;padding:16px}
+    .vehicle{display:flex;gap:12px;align-items:center}
+    img{max-width:100%;height:auto;border-radius:8px}
+    .btn{background:var(--accent);color:white;padding:10px 14px;border-radius:8px;border:none;cursor:pointer}
+    footer{background:#f3f4f6;padding:16px;text-align:center;color:var(--muted)}
+    @media(max-width:800px){.flex{flex-direction:column}}
+    label{display:block;margin:8px 0 4px;font-weight:600}
+    input,select,textarea{width:100%;padding:8px;border:1px solid #d1d5db;border-radius:6px}
+    .small{font-size:0.9rem;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>[Nama Usaha] — Rental Mobil Pariwisata</h1>
+      <p class="small">Sewa Hiace, Elf, Avanza, Innova untuk wisata, antar-jemput bandara, dan rombongan.</p>
+    </div>
+  </header>
+
+  <main class="container" style="padding-top:24px">
+    <!-- Hero / CTA -->
+    <section class="card" aria-labelledby="hero-title">
+      <h2 id="hero-title">Sewa Mobil Mudah & Terpercaya</h2>
+      <p class="small">Pesan online, konfirmasi cepat, pilihan sopir berpengalaman.</p>
+      <div class="flex" style="margin-top:12px">
+        <div class="col">
+          <h3>Daftar Armada</h3>
+          <!-- Example vehicle list: replace with server data or CMS -->
+          <div class="vehicle card" style="margin-bottom:10px">
+            <img src="https://via.placeholder.com/140x90?text=Hiace" alt="Hiace" style="width:140px;height:90px;object-fit:cover">
+            <div>
+              <strong>Toyota Hiace</strong>
+              <div class="small">Kapasitas: 14-16 seat • AC • Sopir berpengalaman</div>
+              <div style="margin-top:6px"><strong>Harga:</strong> Rp 800.000 / hari (mulai)</div>
+            </div>
+          </div>
+
+          <div class="vehicle card" style="margin-bottom:10px">
+            <img src="https://via.placeholder.com/140x90?text=Elf" alt="Elf" style="width:140px;height:90px;object-fit:cover">
+            <div>
+              <strong>Isuzu Elf Long</strong>
+              <div class="small">Kapasitas: 19 seat • Bagasi besar</div>
+              <div style="margin-top:6px"><strong>Harga:</strong> Rp 1.000.000 / hari (mulai)</div>
+            </div>
+          </div>
+
+        </div>
+
+        <aside class="col card">
+          <h3>Form Pemesanan</h3>
+          <form id="bookingForm">
+            <label for="name">Nama</label>
+            <input id="name" required />
+
+            <label for="phone">No. Telepon / WhatsApp</label>
+            <input id="phone" required />
+
+            <label for="vehicle">Pilih Kendaraan</label>
+            <select id="vehicle">
+              <option value="Hiace">Toyota Hiace - 14 seat</option>
+              <option value="Elf">Isuzu Elf - 19 seat</option>
+              <option value="Innova">Toyota Innova - 7 seat</option>
+            </select>
+
+            <label for="date">Tanggal Pakai</label>
+            <input id="date" type="date" required />
+
+            <label for="days">Lama (hari)</label>
+            <input id="days" type="number" min="1" value="1" />
+
+            <label for="notes">Catatan (tujuan, jam ambil)</label>
+            <textarea id="notes" rows="3"></textarea>
+
+            <div style="margin-top:10px;display:flex;gap:8px;align-items:center">
+              <button class="btn" type="submit">Kirim Permintaan</button>
+              <div id="status" class="small" aria-live="polite"></div>
+            </div>
+          </form>
+
+          <hr />
+          <p class="small"><strong>Kontak:</strong> WhatsApp: 08xx-xxxx-xxxx • Telp: (022) xxxx-xxxx</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About & Services -->
+    <section style="margin-top:18px">
+      <div class="flex">
+        <div class="col card">
+          <h3>Tentang Kami</h3>
+          <p class="small">Usaha rental mobil pariwisata berpengalaman sejak [tahun]. Driver berlisensi, armada rutin servis, asuransi kendaraan. Kami melayani paket wisata harian, antar-jemput bandara, sewa jangka panjang, dan drop-off antar kota.</p>
+
+          <h4>Layanan Unggulan</h4>
+          <ul class="small">
+            <li>Paket wisata satu hari / beberapa hari</li>
+            <li>Transportasi event & wedding</li>
+            <li>Transfer bandara & stasiun</li>
+            <li>Drop-off antar provinsi</li>
+          </ul>
+        </div>
+
+        <div class="col card">
+          <h3>Lokasi</h3>
+          <p class="small">[Alamat lengkap]</p>
+          <!-- Replace src with Google Maps embed when ready -->
+          <div style="height:180px;background:#eef2f7;border-radius:8px;display:flex;align-items:center;justify-content:center">Peta (embed Google Maps di sini)</div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">© <span id="year"></span> [Nama Usaha] — All rights reserved.</div>
+  </footer>
+
+  <script>
+    // Small JS to handle form and demo behavior. Replace with server-side API in production.
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('bookingForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      const data = {
+        name: document.getElementById('name').value.trim(),
+        phone: document.getElementById('phone').value.trim(),
+        vehicle: document.getElementById('vehicle').value,
+        date: document.getElementById('date').value,
+        days: document.getElementById('days').value,
+        notes: document.getElementById('notes').value.trim()
+      };
+      // Basic validation
+      if(!data.name || !data.phone || !data.date){
+        document.getElementById('status').textContent = 'Lengkapi nama, telepon, dan tanggal.';
+        return;
+      }
+      document.getElementById('status').textContent = 'Mengirim...';
+
+      // Demo: show message and reset form. In real site: POST to server or integrate WhatsApp API.
+      setTimeout(()=>{
+        document.getElementById('status').textContent = 'Permintaan berhasil dikirim. Kami akan hubungi Anda via WhatsApp.';
+        document.getElementById('bookingForm').reset();
+      },800);
+
+      // Example: open WhatsApp chat prefilled (works on mobile/desktop with WA)
+      // const waText = encodeURIComponent(`Halo, saya ${data.name}. Mau pesan ${data.vehicle} pada ${data.date} selama ${data.days} hari. Catatan: ${data.notes}. Kontak: ${data.phone}`);
+      // window.open('https://wa.me/62xxxxxxxxxx?text='+waText, '_blank');
+    });
+  </script>
+
+  <!--
+    PETUNJUK LANJUTAN (Edit di file ini atau hubungkan ke server/CMS):
+    1. Ganti placeholder [Nama Usaha], kontak, alamat, dan harga dengan data Anda.
+    2. Untuk pemesanan nyata: buat endpoint server (PHP/Node/Python) atau gunakan Google Forms, Airtable, atau integrasi WhatsApp API.
+    3. Hosting murah: shared hosting (cPanel), Vercel/Netlify (untuk static), atau WordPress bila ingin mudah diupdate.
+    4. Domain: beli domain (.com/.id) lalu arahkan ke hosting. Gunakan SSL (Let's Encrypt) supaya https aktif.
+    5. SEO lokal: tambahkan meta tags, halaman "Layanan" untuk setiap rute, dan daftar di Google Business Profile.
+    6. Pembayaran & DP: integrasikan Midtrans / Xendit / transfer bank / link payment. Untuk bukti bayar, minta upload bukti atau verifikasi via WA.
+    7. Fitur lanjutan: sistem manajemen armada, dashboard admin, kalender booking, email/SMS notification, rating pelanggan.
+    8. Jika mau CMS: WordPress + plugin booking (WP Travel, MotoPress, atau plugin booking kendaraan) bisa mempercepat.
+  -->
+
+</body>
+</html>
